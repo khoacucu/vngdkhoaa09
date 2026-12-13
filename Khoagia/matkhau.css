@@ -77,3 +77,34 @@ input[type="password"] {
 	font-size: 25px;
 	color:blue;
 }
+
+@media screen and (max-width: 768px) {
+
+    header {
+        height: auto;
+        padding: 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .a7 {
+        width: 100%;
+        height: auto;
+        padding: 20px 10px;
+        font-size: 16px;
+        white-space: normal;
+        text-align: center;
+    }
+
+}
