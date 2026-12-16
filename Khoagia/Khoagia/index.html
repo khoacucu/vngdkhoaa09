@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+	<head>
+		<title>Khoa Gia</title>
+		<link rel="stylesheet" href="matkhau.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+	</head>
+
+	<body>
+		<h1 class="mkmk">NHẬP MẬT KHẨU ĐI EM ZAIII</h1>
+		<form onsubmit="return kiemtra()">
+
+    <label class="pass">Mật khẩu:</label>
+    <input id="mk" type="password">
+
+    <input type="submit" value="Đăng nhập">
+</form>
+
+<script>
+function kiemtra() {
+    var mk = document.getElementById("mk").value;
+
+    if (mk == "khoagia") {
+        alert("Hay quá ní");
+        window.location.href = "trangchu.html";
+        return false;
+    } 
+    else {
+        alert("Nhập sai r kìa 3 ");
+        return false;
+    }
+}
+</script>
+
+
+	</body>
+
+</html>
